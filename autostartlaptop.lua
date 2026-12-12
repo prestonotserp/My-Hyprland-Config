@@ -66,4 +66,10 @@ hl.on("hyprland.start", function ()
 
     -- Start autostart cleanup
     hl.exec_cmd("~/.config/hypr/scripts/cleanup.sh")
+
+    -- Startup Apps
+    hl.exec_cmd("bash -c 'sleep 3 && protonvpn-app'")
+    hl.exec_cmd("helium-browser")
+    hl.exec_cmd("spotify")
+    hl.exec_cmd("signal-desktop")
 end)
